@@ -1,8 +1,8 @@
 # Hi, I’m Vivek!
 
-### Infrastructure & AI Engineer @ **FinalRound AI** | Co-Founder @ Stealth Fintech Startup
+### Infrastructure & AI Engineer @ **FinalRound AI**
 
-Full-stack engineer building at the intersection of **AI infrastructure**, **distributed systems**, and **fintech**. Currently architecting multi-agent systems and RAG pipelines at FinalRound AI, and building a low-latency trading platform on the side. Previously scaled Soundverse AI to **385,000+ users** and built observability for **25+ services** at Vance.
+Full-stack engineer building at the intersection of **AI infrastructure**, **distributed systems**, and **fintech**. Currently architecting multi-agent systems and RAG pipelines at FinalRound AI. Previously scaled Soundverse AI to **385,000+ users** and built observability for **25+ services** at Vance.
 
 ---
 
