@@ -2,7 +2,7 @@
 
 I'm a platform engineer at [Aspora](https://www.aspora.com), a cross-border fintech. I build and run our observability stack: metrics, logs, traces and alerting, all self-hosted on Kubernetes.
 
-We moved off Datadog and CloudWatch, and went from around $35K a month to around $13K. That covers more than 20 TB of production logs a month, and traces from around 70 services with no sampling.
+We moved off Datadog and CloudWatch, and went from around $35K a month to around $13K. That saves over $250K a year. It covers more than 20 TB of production logs a month, and traces from around 70 services with no sampling.
 
 I wrote down how we did it, including what we got wrong: **[The Aspora Observability Stack](https://www.agarwalvivek.com/blog/series/aspora-observability-stack/)**, in nine parts.
 
