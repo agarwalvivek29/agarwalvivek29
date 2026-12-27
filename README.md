@@ -53,7 +53,7 @@ My biggest project so far has been moving us off Datadog and CloudWatch to a sta
 
 ## Certifications and wins
 
-- **Kubernetes:** CKA, CKAD, KCSA and KCNA ([verify on Credly](https://www.credly.com/users/agarwalvivek29)). CKS is next, and the last one for Kubestronaut.
+- **Kubernetes:** CKA, CKAD, KCSA and KCNA ([verify on Credly](https://www.credly.com/users/agarwalvivek29)).
 - **Hackathons:** won Smart India Hackathon 2024, Innerve 9.0, Hack Karnataka, and the SheCodes 2024 blockchain track
 - **Rashtrapati Bhavan:** invited by the President of India to the Independence Day reception
 
