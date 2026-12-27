@@ -1,6 +1,6 @@
 # Hi, I'm Vivek
 
-I'm a platform engineer at [Aspora](https://www.aspora.com), a cross-border fintech. I build and run our observability stack: metrics, logs, traces and alerting, all self-hosted on Kubernetes.
+I'm a DevSecOps engineer at [Aspora](https://www.aspora.com), a cross-border fintech. I build and run our observability stack: metrics, logs, traces and alerting, all self-hosted on Kubernetes.
 
 We moved off Datadog and CloudWatch, and went from around $35K a month to around $13K. That saves over $250K a year. It covers more than 20 TB of production logs a month, and traces from around 70 services with no sampling.
 
