@@ -40,7 +40,6 @@ My biggest project so far has been moving us off Datadog and CloudWatch to a sta
 ## Writing and talks
 
 - **Series:** [The Aspora Observability Stack](https://www.agarwalvivek.com/blog/series/aspora-observability-stack/). Nine parts on how we chose, tested and run it, and what we got wrong.
-- **Post:** [Your Prod Has DR. Your Pipeline Doesn't.](https://www.agarwalvivek.com/blog/your-prod-has-dr-your-pipeline-doesnt/) Shipping a hotfix when GitHub Actions is down.
 - **Talk:** [The dormant connector that took down our database](https://www.youtube.com/watch?v=Ze7PquO4-xA), at the Debezium Community Showcase.
 
 ## What I work with
