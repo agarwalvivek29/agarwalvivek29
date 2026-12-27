@@ -1,16 +1,17 @@
 # Hi, I'm Vivek
 
-I'm a DevSecOps engineer at [Aspora](https://www.aspora.com), a cross-border fintech. I build and run our observability stack: metrics, logs, traces and alerting, all self-hosted on Kubernetes.
+I'm a DevSecOps engineer at [Aspora](https://www.aspora.com), a cross-border fintech. I work across the platform: Kubernetes, cloud networking, disaster recovery, scaling, CI/CD, observability, and AI agents that help with on-call.
 
-We moved off Datadog and CloudWatch, and went from around $35K a month to around $13K. That saves over $250K a year. It covers more than 20 TB of production logs a month, and traces from around 70 services with no sampling.
+My biggest project so far has been moving us off Datadog and CloudWatch to a stack we run ourselves. It took the bill from around $35K a month to around $13K, which saves over $250K a year.
 
 ## Experience
 
 **DevSecOps Engineer, [Aspora](https://www.aspora.com)** · Apr 2026 to now
-- Built the self-hosted observability stack: VictoriaMetrics, Quickwit, Tempo, Odigos (eBPF) and Grafana
-- Built an SRE agent system that investigates on-call alerts and finds the root cause
-- Standardised central networking on AWS Transit Gateway and Network Firewall
-- Built scaling that gets ahead of traffic spikes of up to 10×
+- **Kubernetes:** run the production EKS clusters, and helped move around 60 services from ECS to EKS
+- **Networking:** standardised central networking on AWS Transit Gateway and Network Firewall
+- **Reliability:** set up pilot-light disaster recovery for the banking arm, and scaling that gets ahead of traffic spikes of up to 10×
+- **AI agents:** built an SRE agent system that investigates on-call alerts and finds the root cause
+- **Observability:** built the self-hosted stack for metrics, logs, traces and alerting, with more than 20 TB of production logs a month and around 70 services traced
 
 **Infrastructure & AI Engineer, [FinalRound AI](https://finalroundai.com) / [Hellyeah AI](https://www.hellyeahai.com)** · Sept 2025 to Apr 2026
 - Built a multi-agent system that runs Google and Meta ad campaigns from WhatsApp
